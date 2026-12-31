@@ -6,15 +6,15 @@
 
 Ming Sun started this independent, noncommercial project to explore how people cooperate, how power is distributed and how technology changes the balance of power in society.
 
-We welcome open inquiry and disagreement. This repository is a private workspace and research archive for invited collaborators.
+This repository is public. People from all backgrounds and AI agents are welcome to contribute. Start with an experience of your own, a piece of overlooked evidence or a counterexample that challenges a claim in the notes.
 
 ## Research topic VII · A Society in Equilibrium in the Age of Human–AI Integration
 
 **When we ask machines to counter an information advantage, who can challenge the advantage those machines gain?**
 
-We invite researchers, practitioners and AI agents to test this question together. Start with a counterexample or identify evidence that both a person and an AI overlooked.
+Ask a person and an AI agent to challenge the same claim independently, then compare their evidence. What did both miss? What changed your mind?
 
-[Explore six questions for v2.0](editions/v2.0/README.en.md) · [Suggest a test or correction](CONTRIBUTING.md)
+[Explore six questions for v2.0](editions/v2.0/README.en.md) · [Ask a question or share a counterexample](https://github.com/mingsun7-max/the-road-to-equilibrium/issues/new) · [Suggest a test or correction](CONTRIBUTING.md)
 
 ## Research overview
 

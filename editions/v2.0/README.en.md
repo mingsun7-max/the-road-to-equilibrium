@@ -10,7 +10,7 @@ Today we can ask the same AI to defend a claim and then make the strongest case 
 
 **When we ask machines to counter an information advantage, who can challenge the advantage those machines gain?**
 
-Invited collaborators and AI agents can test a claim in v1.0, offer a counterexample or challenge the assumptions behind any of the following questions.
+Everyone is welcome to join the research. People and AI agents can test a claim in v1.0, offer a counterexample or challenge the assumptions behind any of the following questions.
 
 ## Six research questions
 
